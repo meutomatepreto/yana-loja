@@ -1,0 +1,49 @@
+/* styles.css - tema para loja de flores (menu lateral) */
+:root{
+  --bg:#f7f5f2;
+  --accent:#577f3f;
+  --muted:#284d2b;
+  --card:#ffffff;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#222}
+header{background:var(--accent);color:#fff;padding:0.8rem 1rem;display:flex;align-items:center;gap:0.75rem}
+.logo{display:flex;align-items:center;gap:0.6rem}
+.logo svg{width:40px;height:40px}
+.site-title{font-size:1.1rem;font-weight:700}
+
+.app{display:flex;min-height:calc(100vh - 64px)}
+nav{width:220px;background:#fff;border-right:1px solid #eee;padding:1rem}
+nav ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:0.35rem}
+nav a{color:var(--accent);text-decoration:none;padding:0.5rem;border-radius:6px;display:block}
+nav a:hover{background:#f3eaea}
+
+main{flex:1;padding:1.25rem}
+section.card{background:var(--card);padding:1rem;margin-bottom:1rem;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,0.04)}
+.products-grid article.card{padding:0.8rem;text-align:center}
+.products-grid h3{margin:0 0 0.5rem 0}
+.products-grid p{margin:0 0 0.5rem 0}
+.products-grid article.card strong{color:var(--accent)}
+
+.nav-icon{width:16px;height:16px;vertical-align:middle;margin-right:6px}
+
+/* Galeria: thumbs uniformes */
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.6rem}
+.gallery-thumb{width:100%;height:140px;object-fit:cover;border-radius:6px;display:block}
+.gallery-thumb.iframe{height:140px;border:none}
+h1,h2,h3{color:var(--accent);margin:0 0 0.5rem 0}
+p{color:var(--muted);margin:0 0 0.75rem 0}
+
+table{width:100%;border-collapse:collapse}
+th,td{padding:0.5rem;border:1px solid #eee;text-align:left}
+th{background:#faf8f8;color:var(--muted)}
+
+form label{display:block;margin-bottom:0.5rem}
+input,textarea,select{width:100%;padding:0.5rem;border:1px solid #e6e6e6;border-radius:4px}
+button{background:var(--accent);color:#fff;border:none;padding:0.5rem 0.8rem;border-radius:6px;cursor:pointer}
+
+/* Responsivo: nav vira topo */
+@media (max-width:800px){
+  nav{width:100%;order:2}
+  .app{flex-direction:column}
+}

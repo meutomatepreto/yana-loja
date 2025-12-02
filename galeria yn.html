@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Galeria - Souls Flowers</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.6rem}
+    .gallery-thumb{width:100%;height:140px;object-fit:cover;border-radius:6px;display:block}
+    .gallery-thumb.iframe{height:140px;border:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="24" cy="18" r="3.5" fill="#ffe066" />
+        <path d="M24 6 C18 6 14 10 14 14 C14 18 18 20 24 18 C30 20 34 18 34 14 C34 10 30 6 24 6 Z" fill="#ff7fbf" />
+        <path d="M12 18 C8 22 8 28 12 32 C16 36 22 34 24 30 C22 26 16 24 12 18 Z" fill="#ff6f91" />
+        <path d="M36 18 C40 22 40 28 36 32 C32 36 26 34 24 30 C26 26 32 24 36 18 Z" fill="#ff6f91" />
+      </svg>
+      <div>
+        <div class="site-title">Souls Cars</div>
+        <div style="font-size:0.8rem;color:#fff;opacity:0.9">Loja de Flores</div>
+      </div>
+    </div>
+  </header>
+  <div class="app">
+    <nav>
+      <ul>
+        <li><a href="inicio yn.html">Início</a></li>
+        <li><a href="produtos yn.html">Produtos</a></li>
+        <li><a href="tabela yn.html">Tabela</a></li>
+        <li><a href="galeria yn.html">Galeria</a></li>
+        <li><a href="cadastro yn.html">Cadastro</a></li>
+        <li><a href="contato yn.html">Contato</a></li>
+        <li><a href="jardinagem yn.html"><svg class="nav-icon" viewBox="0 0 24 24"><path d="M12 2s4 1.5 4 5-2 5-4 5-4-2-4-5 4-5 4-5z" fill="#6aa84f"/><path d="M5 20c0-4 7-7 7-7s7 3 7 7v2H5v-2z" fill="#38761d"/></svg>Jardinagem</a></li>
+      </ul>
+    </nav>
+    <main>
+      <section class="card">
+        <h2>Galeria de Flores</h2>
+        <p>Imagens e vídeos de arranjos.</p>
+        <div class="gallery-grid">
+          <img class="gallery-thumb" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMTEhUUExMWFhUWFxsaGBYXFxgbGxgfGhcXFx4eGR0YHiggHRolHRcXITEhJSkrLi4uGB8zODMtNygtLisBCgoKDg0OGxAQGzIlICUtLS0tLS0tLS8tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIALcBEwMBEQACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAAFAQMEBgcCAAj/xABDEAABAwIEAwUGBQMDAQcFAAABAgMRAAQSITFBBQZREyJhcYEHMpGhscEUQtHh8CNSYjNy8aJTY4KjssLiFRYkQ5L/xAAbAQABBQEBAAAAAAAAAAAAAAADAAECBAUGB//EADgRAAEEAQMCAwYGAQQCAwEAAAEAAgMRBBIhMQVBE1FhInGBkaHwFDKxwdHhBiNCUvEVM0NiciT/2gAMAwEAAhEDEQA/AIEV1KxUsU6SWKZJLFJJeikklikmSxTp16KZMlikkkikkkiknSRSSSgUkl0BSSXYFJMugKdJLFJJeikklikkvRSSSgVEi9kgaXKGwNBFMxjWCmik5JPK6ipJl6KSS9FJJLFJJKBSSSgUkl1FJJeKARBEimIB5SVY4lw5dqvtrf3fzo2/4rIngfjO8WHjuFbY8SDS/lGrDiDdw0YOohQO1W25cUkRcT70IxOa6kFseHtMHEO85n3iNB/iPvXJyPskN4V4uU/8ROtCpQK8CKdMpEV3yoJYpkksUkksUky9FJJLFJJLFJJLFJJJFJJeCZyFMSALKcCzQVn4Ly5BxXCe6RkJ+tcR1v8AyYNZoxHbg7n+FtYfTu8gv0RVXAbZSgcMAbA5Gubh/wArzmMLS74nlXX9PiJvSpD3DmCjB2YCQPUTVJnX8xs3ih5v9Ub8LGW6S3ZBOK8vhS0pt0xA7xJy/wCa6vpP+VNDHHLdZ7ABZ2T0268MAKvPsFCik6gwa7mCZs0bZG8EWsWSMxuLT2XIFFUF0E06SXDSSXopklyCDpTAg8JUnrO1U4oIQMzPyqpn50OFCZ5j7Irjnc0iwwumfobyvXVqtswtMdOh8jTYXUMfNj8SB2od/Me8HcJTQPhdpeKSNWy1JKkpJSnUjapTZ2PDK2GR4DncA9/vt59kmQSPaXtFgcruxtS6sITvv0G5qHUM6PBx3TycDt5nsPilBCZXhje6lcx8PTbYTJwKgZ6zEx65/A1g9F/yVuVG4ZAp7d9u4PFe7g/Aq7l4HhkFnB/VFOWLJBQFlMlYJz2Tp8TIPka5n/I+vzzzeFES1jPLku5s+g7Dz38lo4OE1ket25P6KuvKSHFoEjCogTvBI+1dz0/qzchjNYpxA910sWfH0ONdilArYVZdAU6S6ApJKLd3iU93UnaqWTmMi2Ro4XO3QVi1S3i7NOajKjsPAeFcpLLqJrYK76Jz8L40G0ydTbjc0kk4GKVJqT
+  </div>
+</body>
+</html>

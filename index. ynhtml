@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Souls Flowers - Início</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <!-- logo simples SVG: carro + texto -->
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <path d="M6 36 L10 24 L54 24 L58 36 L54 36 L50 44 L14 44 L10 36 Z" fill="#8a3b3b" />
+        <circle cx="20" cy="48" r="4" fill="#333" />
+        <circle cx="46" cy="48" r="4" fill="#333" />
+      </svg>
+      <div>
+        <div class="site-title">Souls Cars</div>
+        <div style="font-size:0.8rem;color:#fff;opacity:0.9">Loja de Flores</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="app">
+    <nav>
+      <ul>
+        <li><a href="inicio yn.html">Início</a></li>
+        <li><a href="produtos yn.html">Produtos</a></li>
+        <li><a href="tabela yn.html">Tabela</a></li>
+        <li><a href="galeria yn.html">Galeria</a></li>
+        <li><a href="cadastro yn.html">Cadastro</a></li>
+        <li><a href="contato yn.html">Contato</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="card">
+        <h1>Bem-vindo à Snoopy Flowers</h1>
+        <p>Flores frescas e arranjos para todas as ocasiões. Navegue pelo menu lateral.</p>
+      </section>
+
+      <section class="card">
+        <h2>Destaques</h2>
+        <p>Lírios, Tulipas e Girassóis com entregas rápidas.</p>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>
